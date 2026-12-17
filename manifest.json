@@ -1,1 +1,1 @@
-{"name":"VoiceLux AI","short_name":"VoiceLux","start_url":".","display":"standalone","background_color":"#0a0f1e","theme_color":"#0a0f1e","icons":[{"src":"https://cdn-icons-png.flaticon.com/512/4712/4712027.png","sizes":"512x512","type":"image/png"}]}
+{"name":"VoiceLux AI","short_name":"VoiceLux","start_url":".","display":"standalone","background_color":"#0a0f1e","theme_color":"#0a0f1e","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"},{"src":"favicon.png","sizes":"192x192","type":"image/png"}]}
