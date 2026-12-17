@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VoiceLux AI - 4 AI Employees | AI Receptionist for USA Businesses</title>
+<meta name="description" content="VoiceLux AI answers every call 24/7, books appointments and qualifies leads with 4 AI employees on one phone line.">
+<meta name="theme-color" content="#0a0f1e"><link rel="manifest" href="manifest.json">
+<style>*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#0a0f1e;color:#f5efe2}.wrap{max-width:1100px;margin:auto;padding:22px}nav{display:flex;justify-content:space-between;align-items:center}.logo{font-weight:900;letter-spacing:3px}.logo span{color:#d4af37}.badge{border:1px solid #2dd4bf;color:#2dd4bf;padding:7px 14px;border-radius:30px;font-size:13px}.hero{text-align:center;padding:54px 10px 34px}.pill{display:inline-block;border:1px solid #d4af37;color:#e8c96a;padding:9px 18px;border-radius:30px;letter-spacing:2px;font-size:13px}h1{font-family:Georgia,serif;font-size:clamp(42px,8vw,78px);line-height:1.05}h1 em{color:#d4af37}p{color:#cbd5e1;line-height:1.7;font-size:18px}.btn{margin:8px;padding:16px 28px;border-radius:40px;border:1px solid #d4af37;color:#f5efe2;font-weight:800;cursor:pointer;background:transparent;font-size:16px}.gold{background:linear-gradient(135deg,#f3d27a,#b8860b);color:#111;border:0}.stats,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:28px 0}.card{background:#111827;border:1px solid #263248;border-radius:18px;padding:22px}.card b{font-size:30px;color:#d4af37}.tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:22px 0}.tab{padding:18px;border-radius:16px;border:1px solid #334155;background:#111827;color:#fff;font-weight:800;font-size:16px;cursor:pointer}.tab.active{background:linear-gradient(135deg,#f3d27a,#b8860b);color:#111}.panel{background:#111827;border:1px solid #263248;border-radius:20px;padding:28px}footer{text-align:center;color:#94a3b8;padding:34px}</style></head>
+<body><div class="wrap">
+<nav><div class="logo">V <span>VOICELUX</span><br><small>PREMIUM RECEPTIONIST</small></div><div class="badge">● LIVE 24/7</div></nav>
+<section class="hero"><div class="pill">VOICELUX AI • FOR USA CLIENTS</div><p>4 AI Employees • One Phone Line</p>
+<h1>Your Phone Never Misses A Client <em>Again.</em></h1>
+<p>A luxury AI receptionist that answers every call, finds new business, audits websites, writes personal outreach, and books appointments — while your team does the work.</p>
+<button class="btn gold" onclick="demo()">☎ Call Demo — Hear It Live</button>
+<button class="btn" id="installBtn">⬇ Install App</button>
+<div class="stats"><div class="card"><b>24/7</b><p>Always answering</p></div><div class="card"><b>20/day</b><p>New leads found</p></div><div class="card"><b>&lt; 2 sec</b><p>Answer speed</p></div><div class="card"><b>4 AI</b><p>Employees in one</p></div></div></section>
+<h2 style="font-family:Georgia,serif;font-size:36px">Meet Your 4 AI Employees</h2><p>Tap a button. No dropdown, no confusion.</p>
+<div class="tabs"><button class="tab active" onclick="show(0,this)">Receptionist</button><button class="tab" onclick="show(1,this)">Sales</button><button class="tab" onclick="show(2,this)">Support</button><button class="tab" onclick="show(3,this)">Booking</button></div>
+<div class="panel" id="panel"></div>
+<h2 style="font-family:Georgia,serif;font-size:36px;margin-top:44px">Auto Blog + Auto Ads Ready</h2>
+<div class="grid"><div class="card"><b>Auto Blog</b><p>Daily AI receptionist and missed-call articles for Google ranking.</p></div><div class="card"><b>Auto Ads</b><p>AdSense-ready layout. Paste ad code once, ads show automatically.</p></div><div class="card"><b>Install App</b><p>One-tap PWA install. No Play Store fee.</p></div></div>
+<footer>VoiceLux AI • Project 15 • Kolaghat To Dubai</footer></div>
+<script>
+const data=[["Receptionist AI","Answers every call in under 2 seconds, greets callers by business name, takes messages and transfers urgent calls."],["Sales AI","Qualifies new leads, asks budget and timeline, follows up missed enquiries and finds new business every day."],["Support AI","Answers common questions, checks appointment status and solves simple problems without waiting."],["Booking AI","Checks availability, books appointments, sends reminders and reduces no-shows automatically."]];
+function show(i,el){document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));el.classList.add('active');document.getElementById('panel').innerHTML='<h3 style="font-size:28px;color:#d4af37">'+data[i][0]+'</h3><p>'+data[i][1]+'</p>';}
+show(0,document.querySelector('.tab'));
+function demo(){const u=new SpeechSynthesisUtterance("Hello, thank you for calling. This is VoiceLux AI. How may I help you book your appointment today?");u.lang='en-US';speechSynthesis.speak(u);}
+let deferred;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;});
+document.getElementById('installBtn').onclick=()=>{if(deferred)deferred.prompt();else alert('Tap browser menu, then Install App / Add to Home Screen');};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
